@@ -1,0 +1,150 @@
+Start train epoch 1, lr=0.0001 for run StartEnd-20
+Finished epoch 1, took 00:01:09 s
+epoch: 1 validation loss: 3.8731468677520753
+Start train epoch 2, lr=0.0001 for run StartEnd-20
+Finished epoch 2, took 00:01:09 s
+epoch: 2 validation loss: 3.782707452774048
+Start train epoch 3, lr=0.0001 for run StartEnd-20
+Finished epoch 3, took 00:01:09 s
+epoch: 3 validation loss: 3.7384160995483398
+Start train epoch 4, lr=0.0001 for run StartEnd-20
+Finished epoch 4, took 00:01:09 s
+epoch: 4 validation loss: 3.706072378158569
+Start train epoch 5, lr=0.0001 for run StartEnd-20
+Finished epoch 5, took 00:01:09 s
+epoch: 5 validation loss: 3.6887544870376585
+Start train epoch 6, lr=0.0001 for run StartEnd-20
+Finished epoch 6, took 00:01:09 s
+epoch: 6 validation loss: 3.6740224838256834
+Start train epoch 7, lr=0.0001 for run StartEnd-20
+Finished epoch 7, took 00:01:09 s
+epoch: 7 validation loss: 3.659517240524292
+Start train epoch 8, lr=0.0001 for run StartEnd-20
+Finished epoch 8, took 00:01:09 s
+epoch: 8 validation loss: 3.644232416152954
+Start train epoch 9, lr=0.0001 for run StartEnd-20
+Finished epoch 9, took 00:01:09 s
+epoch: 9 validation loss: 3.6410959243774412
+Start train epoch 10, lr=0.0001 for run StartEnd-20
+Finished epoch 10, took 00:01:09 s
+epoch: 10 validation loss: 3.6417469024658202
+Start train epoch 11, lr=0.0001 for run StartEnd-20
+Finished epoch 11, took 00:01:09 s
+epoch: 11 validation loss: 3.635038948059082
+Start train epoch 12, lr=0.0001 for run StartEnd-20
+Finished epoch 12, took 00:01:09 s
+epoch: 12 validation loss: 3.6155202865600584
+Start train epoch 13, lr=0.0001 for run StartEnd-20
+Finished epoch 13, took 00:01:09 s
+epoch: 13 validation loss: 3.6215019702911375
+Start train epoch 14, lr=0.0001 for run StartEnd-20
+Finished epoch 14, took 00:01:09 s
+epoch: 14 validation loss: 3.6127402544021607
+Start train epoch 15, lr=0.0001 for run StartEnd-20
+Finished epoch 15, took 00:01:09 s
+epoch: 15 validation loss: 3.6117249011993406
+Start train epoch 16, lr=0.0001 for run StartEnd-20
+Finished epoch 16, took 00:01:09 s
+epoch: 16 validation loss: 3.600943374633789
+Start train epoch 17, lr=0.0001 for run StartEnd-20
+Finished epoch 17, took 00:01:09 s
+epoch: 17 validation loss: 3.6005623579025268
+Start train epoch 18, lr=0.0001 for run StartEnd-20
+Finished epoch 18, took 00:01:09 s
+epoch: 18 validation loss: 3.6064512014389036
+Start train epoch 19, lr=0.0001 for run StartEnd-20
+Finished epoch 19, took 00:01:09 s
+epoch: 19 validation loss: 3.5908570528030395
+Start train epoch 20, lr=0.0001 for run StartEnd-20
+Finished epoch 20, took 00:01:09 s
+epoch: 20 validation loss: 3.606081008911133
+Start train epoch 21, lr=0.0001 for run StartEnd-20
+Finished epoch 21, took 00:01:09 s
+epoch: 21 validation loss: 3.5895524978637696
+Start train epoch 22, lr=0.0001 for run StartEnd-20
+Finished epoch 22, took 00:01:09 s
+epoch: 22 validation loss: 3.5828842639923097
+Start train epoch 23, lr=0.0001 for run StartEnd-20
+Finished epoch 23, took 00:01:09 s
+epoch: 23 validation loss: 3.5869752407073974
+Start train epoch 24, lr=0.0001 for run StartEnd-20
+Finished epoch 24, took 00:01:09 s
+epoch: 24 validation loss: 3.589008116722107
+Start train epoch 25, lr=0.0001 for run StartEnd-20
+Finished epoch 25, took 00:01:09 s
+epoch: 25 validation loss: 3.5982094526290895
+Start train epoch 26, lr=0.0001 for run StartEnd-20
+Finished epoch 26, took 00:01:09 s
+epoch: 26 validation loss: 3.5786550045013428
+Start train epoch 27, lr=0.0001 for run StartEnd-20
+Finished epoch 27, took 00:01:09 s
+epoch: 27 validation loss: 3.5733680725097656
+Start train epoch 28, lr=0.0001 for run StartEnd-20
+Finished epoch 28, took 00:01:09 s
+epoch: 28 validation loss: 3.5736364126205444
+Start train epoch 29, lr=0.0001 for run StartEnd-20
+Finished epoch 29, took 00:01:09 s
+epoch: 29 validation loss: 3.5717704057693482
+Start train epoch 30, lr=0.0001 for run StartEnd-20
+Finished epoch 30, took 00:01:09 s
+epoch: 30 validation loss: 3.564785861968994
+Start train epoch 31, lr=0.0001 for run StartEnd-20
+Finished epoch 31, took 00:01:09 s
+epoch: 31 validation loss: 3.5688316583633424
+Start train epoch 32, lr=0.0001 for run StartEnd-20
+Finished epoch 32, took 00:01:09 s
+epoch: 32 validation loss: 3.567606472969055
+Start train epoch 33, lr=0.0001 for run StartEnd-20
+Finished epoch 33, took 00:01:09 s
+epoch: 33 validation loss: 3.5973724603652952
+Start train epoch 34, lr=0.0001 for run StartEnd-20
+Finished epoch 34, took 00:01:09 s
+epoch: 34 validation loss: 3.5717615842819215
+Start train epoch 35, lr=0.0001 for run StartEnd-20
+Finished epoch 35, took 00:01:09 s
+epoch: 35 validation loss: 3.5698480367660523
+Start train epoch 36, lr=0.0001 for run StartEnd-20
+Finished epoch 36, took 00:01:09 s
+epoch: 36 validation loss: 3.560819959640503
+Start train epoch 37, lr=0.0001 for run StartEnd-20
+Finished epoch 37, took 00:01:09 s
+epoch: 37 validation loss: 3.5591063022613527
+Start train epoch 38, lr=0.0001 for run StartEnd-20
+Finished epoch 38, took 00:01:09 s
+epoch: 38 validation loss: 3.5607402086257935
+Start train epoch 39, lr=0.0001 for run StartEnd-20
+Finished epoch 39, took 00:01:09 s
+epoch: 39 validation loss: 3.567504358291626
+Start train epoch 40, lr=0.0001 for run StartEnd-20
+Finished epoch 40, took 00:01:09 s
+epoch: 40 validation loss: 3.586548614501953
+Start train epoch 41, lr=0.0001 for run StartEnd-20
+Finished epoch 41, took 00:01:09 s
+epoch: 41 validation loss: 3.5586593627929686
+Start train epoch 42, lr=0.0001 for run StartEnd-20
+Finished epoch 42, took 00:01:09 s
+epoch: 42 validation loss: 3.5589163303375244
+Start train epoch 43, lr=0.0001 for run StartEnd-20
+Finished epoch 43, took 00:01:09 s
+epoch: 43 validation loss: 3.5725441694259645
+Start train epoch 44, lr=0.0001 for run StartEnd-20
+Finished epoch 44, took 00:01:09 s
+epoch: 44 validation loss: 3.567001485824585
+Start train epoch 45, lr=0.0001 for run StartEnd-20
+Finished epoch 45, took 00:01:09 s
+epoch: 45 validation loss: 3.5438610076904298
+Start train epoch 46, lr=0.0001 for run StartEnd-20
+Finished epoch 46, took 00:01:09 s
+epoch: 46 validation loss: 3.5610063552856444
+Start train epoch 47, lr=0.0001 for run StartEnd-20
+Finished epoch 47, took 00:01:09 s
+epoch: 47 validation loss: 3.5633447408676147
+Start train epoch 48, lr=0.0001 for run StartEnd-20
+Finished epoch 48, took 00:01:09 s
+epoch: 48 validation loss: 3.5569534063339234
+Start train epoch 49, lr=0.0001 for run StartEnd-20
+Finished epoch 49, took 00:01:09 s
+epoch: 49 validation loss: 3.553832983970642
+Start train epoch 50, lr=0.0001 for run StartEnd-20
+Finished epoch 50, took 00:01:09 s
+epoch: 50 validation loss: 3.5471803903579713

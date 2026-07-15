@@ -1,0 +1,480 @@
+Job: tsp_se_train
+Executing: python run_train.py --task StartEnd
+Node: issnode1
+GPU Allocated: 0
+Start train epoch 1, lr=0.0001 for run StartEnd-20
+epoch: 1, train_batch_id: 0, avg_cost: 9.459153175354004 grad_norm: 3.3634538650512695, clipped: 1.0
+epoch: 1, train_batch_id: 50, avg_cost: 5.071733474731445 grad_norm: 1.2073655128479004, clipped: 1.0
+epoch: 1, train_batch_id: 100, avg_cost: 4.173053741455078 grad_norm: 0.6228089332580566, clipped: 0.6228089332580566
+epoch: 1, train_batch_id: 150, avg_cost: 3.993360996246338 grad_norm: 1.0351346731185913, clipped: 1.0
+epoch: 1, train_batch_id: 200, avg_cost: 3.9026076793670654 grad_norm: 1.561231017112732, clipped: 1.0
+Finished epoch 1, took 00:01:09 s
+Validating...
+epoch: 1 validation loss: 3.8731468677520753
+Start train epoch 2, lr=0.0001 for run StartEnd-20
+epoch: 2, train_batch_id: 0, avg_cost: 3.873805522918701 grad_norm: 2.2492194175720215, clipped: 1.0
+epoch: 2, train_batch_id: 50, avg_cost: 3.865687847137451 grad_norm: 2.161438465118408, clipped: 1.0
+epoch: 2, train_batch_id: 100, avg_cost: 3.807525157928467 grad_norm: 1.7852632999420166, clipped: 1.0
+epoch: 2, train_batch_id: 150, avg_cost: 3.817018508911133 grad_norm: 1.6817570924758911, clipped: 1.0
+epoch: 2, train_batch_id: 200, avg_cost: 3.802797794342041 grad_norm: 2.9173619747161865, clipped: 1.0
+Finished epoch 2, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 2 validation loss: 3.782707452774048
+Start train epoch 3, lr=0.0001 for run StartEnd-20
+epoch: 3, train_batch_id: 0, avg_cost: 3.783946990966797 grad_norm: 1.380479097366333, clipped: 1.0
+epoch: 3, train_batch_id: 50, avg_cost: 3.7704176902770996 grad_norm: 1.9410269260406494, clipped: 1.0
+epoch: 3, train_batch_id: 100, avg_cost: 3.759270668029785 grad_norm: 1.4958864450454712, clipped: 1.0
+epoch: 3, train_batch_id: 150, avg_cost: 3.7670559883117676 grad_norm: 1.8278535604476929, clipped: 1.0
+epoch: 3, train_batch_id: 200, avg_cost: 3.7570924758911133 grad_norm: 3.209869384765625, clipped: 1.0
+Finished epoch 3, took 00:01:09 s
+Validating...
+epoch: 3 validation loss: 3.7384160995483398
+Start train epoch 4, lr=0.0001 for run StartEnd-20
+epoch: 4, train_batch_id: 0, avg_cost: 3.7417845726013184 grad_norm: 1.8494935035705566, clipped: 1.0
+epoch: 4, train_batch_id: 50, avg_cost: 3.712038516998291 grad_norm: 1.483919382095337, clipped: 1.0
+epoch: 4, train_batch_id: 100, avg_cost: 3.7259912490844727 grad_norm: 1.7867512702941895, clipped: 1.0
+epoch: 4, train_batch_id: 150, avg_cost: 3.714104652404785 grad_norm: 1.8853145837783813, clipped: 1.0
+epoch: 4, train_batch_id: 200, avg_cost: 3.730372428894043 grad_norm: 2.261099338531494, clipped: 1.0
+Finished epoch 4, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 4 validation loss: 3.706072378158569
+Start train epoch 5, lr=0.0001 for run StartEnd-20
+epoch: 5, train_batch_id: 0, avg_cost: 3.689976692199707 grad_norm: 1.4065965414047241, clipped: 1.0
+epoch: 5, train_batch_id: 50, avg_cost: 3.725482940673828 grad_norm: 1.5760047435760498, clipped: 1.0
+epoch: 5, train_batch_id: 100, avg_cost: 3.686216354370117 grad_norm: 1.4054510593414307, clipped: 1.0
+epoch: 5, train_batch_id: 150, avg_cost: 3.699195384979248 grad_norm: 2.352836847305298, clipped: 1.0
+epoch: 5, train_batch_id: 200, avg_cost: 3.7104740142822266 grad_norm: 2.217949151992798, clipped: 1.0
+Finished epoch 5, took 00:01:09 s
+Validating...
+epoch: 5 validation loss: 3.6887544870376585
+Start train epoch 6, lr=0.0001 for run StartEnd-20
+epoch: 6, train_batch_id: 0, avg_cost: 3.682953357696533 grad_norm: 1.4835559129714966, clipped: 1.0
+epoch: 6, train_batch_id: 50, avg_cost: 3.692936897277832 grad_norm: 2.1597211360931396, clipped: 1.0
+epoch: 6, train_batch_id: 100, avg_cost: 3.685319423675537 grad_norm: 2.9682297706604004, clipped: 1.0
+epoch: 6, train_batch_id: 150, avg_cost: 3.6823890209198 grad_norm: 1.3433337211608887, clipped: 1.0
+epoch: 6, train_batch_id: 200, avg_cost: 3.677000045776367 grad_norm: 2.6134259700775146, clipped: 1.0
+Finished epoch 6, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 6 validation loss: 3.6740224838256834
+Start train epoch 7, lr=0.0001 for run StartEnd-20
+epoch: 7, train_batch_id: 0, avg_cost: 3.6809616088867188 grad_norm: 1.6467821598052979, clipped: 1.0
+epoch: 7, train_batch_id: 50, avg_cost: 3.6793813705444336 grad_norm: 1.6460490226745605, clipped: 1.0
+epoch: 7, train_batch_id: 100, avg_cost: 3.6662395000457764 grad_norm: 1.5609487295150757, clipped: 1.0
+epoch: 7, train_batch_id: 150, avg_cost: 3.6475586891174316 grad_norm: 1.4544765949249268, clipped: 1.0
+epoch: 7, train_batch_id: 200, avg_cost: 3.6545722484588623 grad_norm: 4.458504676818848, clipped: 1.0
+Finished epoch 7, took 00:01:09 s
+Validating...
+epoch: 7 validation loss: 3.659517240524292
+Start train epoch 8, lr=0.0001 for run StartEnd-20
+epoch: 8, train_batch_id: 0, avg_cost: 3.6499321460723877 grad_norm: 1.6125763654708862, clipped: 1.0
+epoch: 8, train_batch_id: 50, avg_cost: 3.6518373489379883 grad_norm: 1.7855547666549683, clipped: 1.0
+epoch: 8, train_batch_id: 100, avg_cost: 3.665818452835083 grad_norm: 1.8192863464355469, clipped: 1.0
+epoch: 8, train_batch_id: 150, avg_cost: 3.6478538513183594 grad_norm: 1.7047399282455444, clipped: 1.0
+epoch: 8, train_batch_id: 200, avg_cost: 3.656586170196533 grad_norm: 1.9357171058654785, clipped: 1.0
+Finished epoch 8, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 8 validation loss: 3.644232416152954
+Start train epoch 9, lr=0.0001 for run StartEnd-20
+epoch: 9, train_batch_id: 0, avg_cost: 3.6558938026428223 grad_norm: 2.1724753379821777, clipped: 1.0
+epoch: 9, train_batch_id: 50, avg_cost: 3.646136999130249 grad_norm: 2.239095449447632, clipped: 1.0
+epoch: 9, train_batch_id: 100, avg_cost: 3.646829843521118 grad_norm: 1.7416584491729736, clipped: 1.0
+epoch: 9, train_batch_id: 150, avg_cost: 3.639113426208496 grad_norm: 1.7257342338562012, clipped: 1.0
+epoch: 9, train_batch_id: 200, avg_cost: 3.6341841220855713 grad_norm: 1.6553620100021362, clipped: 1.0
+Finished epoch 9, took 00:01:09 s
+Validating...
+epoch: 9 validation loss: 3.6410959243774412
+Start train epoch 10, lr=0.0001 for run StartEnd-20
+epoch: 10, train_batch_id: 0, avg_cost: 3.657618284225464 grad_norm: 1.903874397277832, clipped: 1.0
+epoch: 10, train_batch_id: 50, avg_cost: 3.646149158477783 grad_norm: 2.7043564319610596, clipped: 1.0
+epoch: 10, train_batch_id: 100, avg_cost: 3.636848211288452 grad_norm: 2.0174143314361572, clipped: 1.0
+epoch: 10, train_batch_id: 150, avg_cost: 3.666759490966797 grad_norm: 1.9054728746414185, clipped: 1.0
+epoch: 10, train_batch_id: 200, avg_cost: 3.645799398422241 grad_norm: 3.0096049308776855, clipped: 1.0
+Finished epoch 10, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 10 validation loss: 3.6417469024658202
+Start train epoch 11, lr=0.0001 for run StartEnd-20
+epoch: 11, train_batch_id: 0, avg_cost: 3.6456704139709473 grad_norm: 1.4285186529159546, clipped: 1.0
+epoch: 11, train_batch_id: 50, avg_cost: 3.632920265197754 grad_norm: 3.2574031352996826, clipped: 1.0
+epoch: 11, train_batch_id: 100, avg_cost: 3.6375653743743896 grad_norm: 1.8269199132919312, clipped: 1.0
+epoch: 11, train_batch_id: 150, avg_cost: 3.6435890197753906 grad_norm: 3.3265373706817627, clipped: 1.0
+epoch: 11, train_batch_id: 200, avg_cost: 3.631436347961426 grad_norm: 1.988702416419983, clipped: 1.0
+Finished epoch 11, took 00:01:09 s
+Validating...
+epoch: 11 validation loss: 3.635038948059082
+Start train epoch 12, lr=0.0001 for run StartEnd-20
+epoch: 12, train_batch_id: 0, avg_cost: 3.638561725616455 grad_norm: 3.4743142127990723, clipped: 1.0
+epoch: 12, train_batch_id: 50, avg_cost: 3.631957769393921 grad_norm: 1.9707874059677124, clipped: 1.0
+epoch: 12, train_batch_id: 100, avg_cost: 3.635143280029297 grad_norm: 3.0940730571746826, clipped: 1.0
+epoch: 12, train_batch_id: 150, avg_cost: 3.612797260284424 grad_norm: 1.9302518367767334, clipped: 1.0
+epoch: 12, train_batch_id: 200, avg_cost: 3.622202157974243 grad_norm: 2.3091368675231934, clipped: 1.0
+Finished epoch 12, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 12 validation loss: 3.6155202865600584
+Start train epoch 13, lr=0.0001 for run StartEnd-20
+epoch: 13, train_batch_id: 0, avg_cost: 3.614797830581665 grad_norm: 1.1687017679214478, clipped: 1.0
+epoch: 13, train_batch_id: 50, avg_cost: 3.6128087043762207 grad_norm: 1.3584671020507812, clipped: 1.0
+epoch: 13, train_batch_id: 100, avg_cost: 3.6274309158325195 grad_norm: 1.931596279144287, clipped: 1.0
+epoch: 13, train_batch_id: 150, avg_cost: 3.616896390914917 grad_norm: 1.7713226079940796, clipped: 1.0
+epoch: 13, train_batch_id: 200, avg_cost: 3.6341636180877686 grad_norm: 2.0695276260375977, clipped: 1.0
+Finished epoch 13, took 00:01:09 s
+Validating...
+epoch: 13 validation loss: 3.6215019702911375
+Start train epoch 14, lr=0.0001 for run StartEnd-20
+epoch: 14, train_batch_id: 0, avg_cost: 3.6270813941955566 grad_norm: 2.5360569953918457, clipped: 1.0
+epoch: 14, train_batch_id: 50, avg_cost: 3.608790397644043 grad_norm: 1.2479809522628784, clipped: 1.0
+epoch: 14, train_batch_id: 100, avg_cost: 3.598365306854248 grad_norm: 1.4692857265472412, clipped: 1.0
+epoch: 14, train_batch_id: 150, avg_cost: 3.6004464626312256 grad_norm: 1.9991521835327148, clipped: 1.0
+epoch: 14, train_batch_id: 200, avg_cost: 3.6067442893981934 grad_norm: 1.6386843919754028, clipped: 1.0
+Finished epoch 14, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 14 validation loss: 3.6127402544021607
+Start train epoch 15, lr=0.0001 for run StartEnd-20
+epoch: 15, train_batch_id: 0, avg_cost: 3.605724811553955 grad_norm: 1.6240328550338745, clipped: 1.0
+epoch: 15, train_batch_id: 50, avg_cost: 3.5894672870635986 grad_norm: 1.2077014446258545, clipped: 1.0
+epoch: 15, train_batch_id: 100, avg_cost: 3.604095458984375 grad_norm: 1.6157965660095215, clipped: 1.0
+epoch: 15, train_batch_id: 150, avg_cost: 3.589951753616333 grad_norm: 1.5679024457931519, clipped: 1.0
+epoch: 15, train_batch_id: 200, avg_cost: 3.6181960105895996 grad_norm: 2.759956121444702, clipped: 1.0
+Finished epoch 15, took 00:01:09 s
+Validating...
+epoch: 15 validation loss: 3.6117249011993406
+Start train epoch 16, lr=0.0001 for run StartEnd-20
+epoch: 16, train_batch_id: 0, avg_cost: 3.5921754837036133 grad_norm: 1.8269965648651123, clipped: 1.0
+epoch: 16, train_batch_id: 50, avg_cost: 3.6068148612976074 grad_norm: 2.1565613746643066, clipped: 1.0
+epoch: 16, train_batch_id: 100, avg_cost: 3.603179454803467 grad_norm: 2.4620718955993652, clipped: 1.0
+epoch: 16, train_batch_id: 150, avg_cost: 3.6166794300079346 grad_norm: 1.643871784210205, clipped: 1.0
+epoch: 16, train_batch_id: 200, avg_cost: 3.5884881019592285 grad_norm: 1.4819793701171875, clipped: 1.0
+Finished epoch 16, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 16 validation loss: 3.600943374633789
+Start train epoch 17, lr=0.0001 for run StartEnd-20
+epoch: 17, train_batch_id: 0, avg_cost: 3.5965921878814697 grad_norm: 1.629086971282959, clipped: 1.0
+epoch: 17, train_batch_id: 50, avg_cost: 3.614326000213623 grad_norm: 1.2083932161331177, clipped: 1.0
+epoch: 17, train_batch_id: 100, avg_cost: 3.586625814437866 grad_norm: 2.059887647628784, clipped: 1.0
+epoch: 17, train_batch_id: 150, avg_cost: 3.6123013496398926 grad_norm: 1.374816656112671, clipped: 1.0
+epoch: 17, train_batch_id: 200, avg_cost: 3.6181178092956543 grad_norm: 2.48663592338562, clipped: 1.0
+Finished epoch 17, took 00:01:09 s
+Validating...
+epoch: 17 validation loss: 3.6005623579025268
+Start train epoch 18, lr=0.0001 for run StartEnd-20
+epoch: 18, train_batch_id: 0, avg_cost: 3.599034070968628 grad_norm: 3.097867965698242, clipped: 1.0
+epoch: 18, train_batch_id: 50, avg_cost: 3.5990662574768066 grad_norm: 1.8036134243011475, clipped: 1.0
+epoch: 18, train_batch_id: 100, avg_cost: 3.589691638946533 grad_norm: 1.5970098972320557, clipped: 1.0
+epoch: 18, train_batch_id: 150, avg_cost: 3.6021888256073 grad_norm: 1.5233635902404785, clipped: 1.0
+epoch: 18, train_batch_id: 200, avg_cost: 3.617824077606201 grad_norm: 1.7204173803329468, clipped: 1.0
+Finished epoch 18, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 18 validation loss: 3.6064512014389036
+Start train epoch 19, lr=0.0001 for run StartEnd-20
+epoch: 19, train_batch_id: 0, avg_cost: 3.584207534790039 grad_norm: 1.9598771333694458, clipped: 1.0
+epoch: 19, train_batch_id: 50, avg_cost: 3.6045026779174805 grad_norm: 1.7647113800048828, clipped: 1.0
+epoch: 19, train_batch_id: 100, avg_cost: 3.62614107131958 grad_norm: 1.2309519052505493, clipped: 1.0
+epoch: 19, train_batch_id: 150, avg_cost: 3.603238821029663 grad_norm: 1.5359714031219482, clipped: 1.0
+epoch: 19, train_batch_id: 200, avg_cost: 3.5975089073181152 grad_norm: 1.2310274839401245, clipped: 1.0
+Finished epoch 19, took 00:01:09 s
+Validating...
+epoch: 19 validation loss: 3.5908570528030395
+Start train epoch 20, lr=0.0001 for run StartEnd-20
+epoch: 20, train_batch_id: 0, avg_cost: 3.599137544631958 grad_norm: 1.8394954204559326, clipped: 1.0
+epoch: 20, train_batch_id: 50, avg_cost: 3.6039202213287354 grad_norm: 1.4741603136062622, clipped: 1.0
+epoch: 20, train_batch_id: 100, avg_cost: 3.5879034996032715 grad_norm: 2.217561721801758, clipped: 1.0
+epoch: 20, train_batch_id: 150, avg_cost: 3.6189041137695312 grad_norm: 1.9563207626342773, clipped: 1.0
+epoch: 20, train_batch_id: 200, avg_cost: 3.604559898376465 grad_norm: 2.786379814147949, clipped: 1.0
+Finished epoch 20, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 20 validation loss: 3.606081008911133
+Start train epoch 21, lr=0.0001 for run StartEnd-20
+epoch: 21, train_batch_id: 0, avg_cost: 3.6100218296051025 grad_norm: 2.496138334274292, clipped: 1.0
+epoch: 21, train_batch_id: 50, avg_cost: 3.5843753814697266 grad_norm: 1.5985151529312134, clipped: 1.0
+epoch: 21, train_batch_id: 100, avg_cost: 3.5933876037597656 grad_norm: 1.9497509002685547, clipped: 1.0
+epoch: 21, train_batch_id: 150, avg_cost: 3.582385301589966 grad_norm: 1.7838895320892334, clipped: 1.0
+epoch: 21, train_batch_id: 200, avg_cost: 3.574051856994629 grad_norm: 1.8974837064743042, clipped: 1.0
+Finished epoch 21, took 00:01:09 s
+Validating...
+epoch: 21 validation loss: 3.5895524978637696
+Start train epoch 22, lr=0.0001 for run StartEnd-20
+epoch: 22, train_batch_id: 0, avg_cost: 3.594855546951294 grad_norm: 1.7102875709533691, clipped: 1.0
+epoch: 22, train_batch_id: 50, avg_cost: 3.597712993621826 grad_norm: 1.718672275543213, clipped: 1.0
+epoch: 22, train_batch_id: 100, avg_cost: 3.5876424312591553 grad_norm: 3.5641114711761475, clipped: 1.0
+epoch: 22, train_batch_id: 150, avg_cost: 3.600184917449951 grad_norm: 2.0944385528564453, clipped: 1.0
+epoch: 22, train_batch_id: 200, avg_cost: 3.588669776916504 grad_norm: 2.2129569053649902, clipped: 1.0
+Finished epoch 22, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 22 validation loss: 3.5828842639923097
+Start train epoch 23, lr=0.0001 for run StartEnd-20
+epoch: 23, train_batch_id: 0, avg_cost: 3.61430287361145 grad_norm: 2.466306209564209, clipped: 1.0
+epoch: 23, train_batch_id: 50, avg_cost: 3.5897409915924072 grad_norm: 1.4430978298187256, clipped: 1.0
+epoch: 23, train_batch_id: 100, avg_cost: 3.592459201812744 grad_norm: 1.614524245262146, clipped: 1.0
+epoch: 23, train_batch_id: 150, avg_cost: 3.599179267883301 grad_norm: 1.4056448936462402, clipped: 1.0
+epoch: 23, train_batch_id: 200, avg_cost: 3.5810084342956543 grad_norm: 1.8925946950912476, clipped: 1.0
+Finished epoch 23, took 00:01:09 s
+Validating...
+epoch: 23 validation loss: 3.5869752407073974
+Start train epoch 24, lr=0.0001 for run StartEnd-20
+epoch: 24, train_batch_id: 0, avg_cost: 3.5862624645233154 grad_norm: 1.523247241973877, clipped: 1.0
+epoch: 24, train_batch_id: 50, avg_cost: 3.584139823913574 grad_norm: 2.6437416076660156, clipped: 1.0
+epoch: 24, train_batch_id: 100, avg_cost: 3.587662696838379 grad_norm: 1.6449525356292725, clipped: 1.0
+epoch: 24, train_batch_id: 150, avg_cost: 3.584294557571411 grad_norm: 2.5535433292388916, clipped: 1.0
+epoch: 24, train_batch_id: 200, avg_cost: 3.581390857696533 grad_norm: 1.240415096282959, clipped: 1.0
+Finished epoch 24, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 24 validation loss: 3.589008116722107
+Start train epoch 25, lr=0.0001 for run StartEnd-20
+epoch: 25, train_batch_id: 0, avg_cost: 3.579279899597168 grad_norm: 1.8466852903366089, clipped: 1.0
+epoch: 25, train_batch_id: 50, avg_cost: 3.5984292030334473 grad_norm: 1.1530011892318726, clipped: 1.0
+epoch: 25, train_batch_id: 100, avg_cost: 3.605665922164917 grad_norm: 1.7095677852630615, clipped: 1.0
+epoch: 25, train_batch_id: 150, avg_cost: 3.5973658561706543 grad_norm: 2.010054111480713, clipped: 1.0
+epoch: 25, train_batch_id: 200, avg_cost: 3.553891897201538 grad_norm: 1.9830831289291382, clipped: 1.0
+Finished epoch 25, took 00:01:09 s
+Validating...
+epoch: 25 validation loss: 3.5982094526290895
+Start train epoch 26, lr=0.0001 for run StartEnd-20
+epoch: 26, train_batch_id: 0, avg_cost: 3.6037168502807617 grad_norm: 1.7728034257888794, clipped: 1.0
+epoch: 26, train_batch_id: 50, avg_cost: 3.5660300254821777 grad_norm: 1.300209641456604, clipped: 1.0
+epoch: 26, train_batch_id: 100, avg_cost: 3.5817201137542725 grad_norm: 3.2699923515319824, clipped: 1.0
+epoch: 26, train_batch_id: 150, avg_cost: 3.5682568550109863 grad_norm: 1.2744852304458618, clipped: 1.0
+epoch: 26, train_batch_id: 200, avg_cost: 3.580237627029419 grad_norm: 1.721224069595337, clipped: 1.0
+Finished epoch 26, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 26 validation loss: 3.5786550045013428
+Start train epoch 27, lr=0.0001 for run StartEnd-20
+epoch: 27, train_batch_id: 0, avg_cost: 3.5764312744140625 grad_norm: 2.0567562580108643, clipped: 1.0
+epoch: 27, train_batch_id: 50, avg_cost: 3.5802388191223145 grad_norm: 1.0553215742111206, clipped: 1.0
+epoch: 27, train_batch_id: 100, avg_cost: 3.582770824432373 grad_norm: 1.7867411375045776, clipped: 1.0
+epoch: 27, train_batch_id: 150, avg_cost: 3.578148365020752 grad_norm: 1.6960312128067017, clipped: 1.0
+epoch: 27, train_batch_id: 200, avg_cost: 3.568598985671997 grad_norm: 1.3588038682937622, clipped: 1.0
+Finished epoch 27, took 00:01:09 s
+Validating...
+epoch: 27 validation loss: 3.5733680725097656
+Start train epoch 28, lr=0.0001 for run StartEnd-20
+epoch: 28, train_batch_id: 0, avg_cost: 3.5750041007995605 grad_norm: 1.3589450120925903, clipped: 1.0
+epoch: 28, train_batch_id: 50, avg_cost: 3.5712976455688477 grad_norm: 1.4123330116271973, clipped: 1.0
+epoch: 28, train_batch_id: 100, avg_cost: 3.5734381675720215 grad_norm: 2.1182756423950195, clipped: 1.0
+epoch: 28, train_batch_id: 150, avg_cost: 3.5862128734588623 grad_norm: 1.4511628150939941, clipped: 1.0
+epoch: 28, train_batch_id: 200, avg_cost: 3.5784318447113037 grad_norm: 2.151935338973999, clipped: 1.0
+Finished epoch 28, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 28 validation loss: 3.5736364126205444
+Start train epoch 29, lr=0.0001 for run StartEnd-20
+epoch: 29, train_batch_id: 0, avg_cost: 3.5792126655578613 grad_norm: 2.056591749191284, clipped: 1.0
+epoch: 29, train_batch_id: 50, avg_cost: 3.576230525970459 grad_norm: 1.7709276676177979, clipped: 1.0
+epoch: 29, train_batch_id: 100, avg_cost: 3.5914225578308105 grad_norm: 1.805911898612976, clipped: 1.0
+epoch: 29, train_batch_id: 150, avg_cost: 3.562426805496216 grad_norm: 1.2434189319610596, clipped: 1.0
+epoch: 29, train_batch_id: 200, avg_cost: 3.5898518562316895 grad_norm: 2.7595508098602295, clipped: 1.0
+Finished epoch 29, took 00:01:09 s
+Validating...
+epoch: 29 validation loss: 3.5717704057693482
+Start train epoch 30, lr=0.0001 for run StartEnd-20
+epoch: 30, train_batch_id: 0, avg_cost: 3.5537257194519043 grad_norm: 1.9162546396255493, clipped: 1.0
+epoch: 30, train_batch_id: 50, avg_cost: 3.586855888366699 grad_norm: 1.6236283779144287, clipped: 1.0
+epoch: 30, train_batch_id: 100, avg_cost: 3.5839157104492188 grad_norm: 1.413529396057129, clipped: 1.0
+epoch: 30, train_batch_id: 150, avg_cost: 3.5745346546173096 grad_norm: 1.4183152914047241, clipped: 1.0
+epoch: 30, train_batch_id: 200, avg_cost: 3.566859722137451 grad_norm: 2.5508065223693848, clipped: 1.0
+Finished epoch 30, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 30 validation loss: 3.564785861968994
+Start train epoch 31, lr=0.0001 for run StartEnd-20
+epoch: 31, train_batch_id: 0, avg_cost: 3.5788681507110596 grad_norm: 2.955179214477539, clipped: 1.0
+epoch: 31, train_batch_id: 50, avg_cost: 3.581120014190674 grad_norm: 1.528542399406433, clipped: 1.0
+epoch: 31, train_batch_id: 100, avg_cost: 3.5659022331237793 grad_norm: 1.8862708806991577, clipped: 1.0
+epoch: 31, train_batch_id: 150, avg_cost: 3.5802831649780273 grad_norm: 1.5327328443527222, clipped: 1.0
+epoch: 31, train_batch_id: 200, avg_cost: 3.5675013065338135 grad_norm: 2.5029821395874023, clipped: 1.0
+Finished epoch 31, took 00:01:09 s
+Validating...
+epoch: 31 validation loss: 3.5688316583633424
+Start train epoch 32, lr=0.0001 for run StartEnd-20
+epoch: 32, train_batch_id: 0, avg_cost: 3.5862088203430176 grad_norm: 1.5428075790405273, clipped: 1.0
+epoch: 32, train_batch_id: 50, avg_cost: 3.5666778087615967 grad_norm: 1.7431187629699707, clipped: 1.0
+epoch: 32, train_batch_id: 100, avg_cost: 3.5493874549865723 grad_norm: 2.0812795162200928, clipped: 1.0
+epoch: 32, train_batch_id: 150, avg_cost: 3.5860800743103027 grad_norm: 3.407958745956421, clipped: 1.0
+epoch: 32, train_batch_id: 200, avg_cost: 3.5688018798828125 grad_norm: 1.750386357307434, clipped: 1.0
+Finished epoch 32, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 32 validation loss: 3.567606472969055
+Start train epoch 33, lr=0.0001 for run StartEnd-20
+epoch: 33, train_batch_id: 0, avg_cost: 3.5830228328704834 grad_norm: 2.1285760402679443, clipped: 1.0
+epoch: 33, train_batch_id: 50, avg_cost: 3.579209327697754 grad_norm: 2.5267350673675537, clipped: 1.0
+epoch: 33, train_batch_id: 100, avg_cost: 3.5837388038635254 grad_norm: 1.4596670866012573, clipped: 1.0
+epoch: 33, train_batch_id: 150, avg_cost: 3.5585193634033203 grad_norm: 1.3781579732894897, clipped: 1.0
+epoch: 33, train_batch_id: 200, avg_cost: 3.547873020172119 grad_norm: 1.3191357851028442, clipped: 1.0
+Finished epoch 33, took 00:01:09 s
+Validating...
+epoch: 33 validation loss: 3.5973724603652952
+Start train epoch 34, lr=0.0001 for run StartEnd-20
+epoch: 34, train_batch_id: 0, avg_cost: 3.6073522567749023 grad_norm: 1.960318684577942, clipped: 1.0
+epoch: 34, train_batch_id: 50, avg_cost: 3.5638346672058105 grad_norm: 1.6626293659210205, clipped: 1.0
+epoch: 34, train_batch_id: 100, avg_cost: 3.5639638900756836 grad_norm: 1.9237934350967407, clipped: 1.0
+epoch: 34, train_batch_id: 150, avg_cost: 3.5692391395568848 grad_norm: 1.318106770515442, clipped: 1.0
+epoch: 34, train_batch_id: 200, avg_cost: 3.5735716819763184 grad_norm: 1.3248088359832764, clipped: 1.0
+Finished epoch 34, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 34 validation loss: 3.5717615842819215
+Start train epoch 35, lr=0.0001 for run StartEnd-20
+epoch: 35, train_batch_id: 0, avg_cost: 3.573840379714966 grad_norm: 2.3587846755981445, clipped: 1.0
+epoch: 35, train_batch_id: 50, avg_cost: 3.580432891845703 grad_norm: 1.9959375858306885, clipped: 1.0
+epoch: 35, train_batch_id: 100, avg_cost: 3.5718863010406494 grad_norm: 2.464165449142456, clipped: 1.0
+epoch: 35, train_batch_id: 150, avg_cost: 3.5688228607177734 grad_norm: 1.5427889823913574, clipped: 1.0
+epoch: 35, train_batch_id: 200, avg_cost: 3.57193660736084 grad_norm: 1.9710798263549805, clipped: 1.0
+Finished epoch 35, took 00:01:09 s
+Validating...
+epoch: 35 validation loss: 3.5698480367660523
+Start train epoch 36, lr=0.0001 for run StartEnd-20
+epoch: 36, train_batch_id: 0, avg_cost: 3.5727832317352295 grad_norm: 4.345820426940918, clipped: 1.0
+epoch: 36, train_batch_id: 50, avg_cost: 3.562513828277588 grad_norm: 1.3358561992645264, clipped: 1.0
+epoch: 36, train_batch_id: 100, avg_cost: 3.561375617980957 grad_norm: 1.617695927619934, clipped: 1.0
+epoch: 36, train_batch_id: 150, avg_cost: 3.5781826972961426 grad_norm: 4.200268745422363, clipped: 1.0
+epoch: 36, train_batch_id: 200, avg_cost: 3.5700979232788086 grad_norm: 1.2835721969604492, clipped: 1.0
+Finished epoch 36, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 36 validation loss: 3.560819959640503
+Start train epoch 37, lr=0.0001 for run StartEnd-20
+epoch: 37, train_batch_id: 0, avg_cost: 3.5641403198242188 grad_norm: 1.668172001838684, clipped: 1.0
+epoch: 37, train_batch_id: 50, avg_cost: 3.55796217918396 grad_norm: 1.2690839767456055, clipped: 1.0
+epoch: 37, train_batch_id: 100, avg_cost: 3.5566580295562744 grad_norm: 2.2248544692993164, clipped: 1.0
+epoch: 37, train_batch_id: 150, avg_cost: 3.5729966163635254 grad_norm: 2.0854151248931885, clipped: 1.0
+epoch: 37, train_batch_id: 200, avg_cost: 3.5801103115081787 grad_norm: 2.0985159873962402, clipped: 1.0
+Finished epoch 37, took 00:01:09 s
+Validating...
+epoch: 37 validation loss: 3.5591063022613527
+Start train epoch 38, lr=0.0001 for run StartEnd-20
+epoch: 38, train_batch_id: 0, avg_cost: 3.5676023960113525 grad_norm: 1.3118218183517456, clipped: 1.0
+epoch: 38, train_batch_id: 50, avg_cost: 3.544006824493408 grad_norm: 1.1514853239059448, clipped: 1.0
+epoch: 38, train_batch_id: 100, avg_cost: 3.5530974864959717 grad_norm: 1.3351467847824097, clipped: 1.0
+epoch: 38, train_batch_id: 150, avg_cost: 3.5624351501464844 grad_norm: 1.545844554901123, clipped: 1.0
+epoch: 38, train_batch_id: 200, avg_cost: 3.5633926391601562 grad_norm: 3.152327299118042, clipped: 1.0
+Finished epoch 38, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 38 validation loss: 3.5607402086257935
+Start train epoch 39, lr=0.0001 for run StartEnd-20
+epoch: 39, train_batch_id: 0, avg_cost: 3.554300546646118 grad_norm: 1.8599092960357666, clipped: 1.0
+epoch: 39, train_batch_id: 50, avg_cost: 3.5642037391662598 grad_norm: 1.9904029369354248, clipped: 1.0
+epoch: 39, train_batch_id: 100, avg_cost: 3.576859474182129 grad_norm: 1.4919986724853516, clipped: 1.0
+epoch: 39, train_batch_id: 150, avg_cost: 3.54193115234375 grad_norm: 0.9663681983947754, clipped: 0.9663681983947754
+epoch: 39, train_batch_id: 200, avg_cost: 3.5614686012268066 grad_norm: 1.4147217273712158, clipped: 1.0
+Finished epoch 39, took 00:01:09 s
+Validating...
+epoch: 39 validation loss: 3.567504358291626
+Start train epoch 40, lr=0.0001 for run StartEnd-20
+epoch: 40, train_batch_id: 0, avg_cost: 3.576064109802246 grad_norm: 1.7868484258651733, clipped: 1.0
+epoch: 40, train_batch_id: 50, avg_cost: 3.557187080383301 grad_norm: 2.584552049636841, clipped: 1.0
+epoch: 40, train_batch_id: 100, avg_cost: 3.556969165802002 grad_norm: 2.294262409210205, clipped: 1.0
+epoch: 40, train_batch_id: 150, avg_cost: 3.5817110538482666 grad_norm: 1.533798098564148, clipped: 1.0
+epoch: 40, train_batch_id: 200, avg_cost: 3.5852136611938477 grad_norm: 1.6899771690368652, clipped: 1.0
+Finished epoch 40, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 40 validation loss: 3.586548614501953
+Start train epoch 41, lr=0.0001 for run StartEnd-20
+epoch: 41, train_batch_id: 0, avg_cost: 3.589841604232788 grad_norm: 1.7493973970413208, clipped: 1.0
+epoch: 41, train_batch_id: 50, avg_cost: 3.5733542442321777 grad_norm: 2.5247995853424072, clipped: 1.0
+epoch: 41, train_batch_id: 100, avg_cost: 3.567342758178711 grad_norm: 2.447556495666504, clipped: 1.0
+epoch: 41, train_batch_id: 150, avg_cost: 3.5497334003448486 grad_norm: 1.5860838890075684, clipped: 1.0
+epoch: 41, train_batch_id: 200, avg_cost: 3.5741126537323 grad_norm: 2.1955277919769287, clipped: 1.0
+Finished epoch 41, took 00:01:09 s
+Validating...
+epoch: 41 validation loss: 3.5586593627929686
+Start train epoch 42, lr=0.0001 for run StartEnd-20
+epoch: 42, train_batch_id: 0, avg_cost: 3.5525269508361816 grad_norm: 1.2909774780273438, clipped: 1.0
+epoch: 42, train_batch_id: 50, avg_cost: 3.5519793033599854 grad_norm: 1.328876256942749, clipped: 1.0
+epoch: 42, train_batch_id: 100, avg_cost: 3.545283794403076 grad_norm: 1.7530335187911987, clipped: 1.0
+epoch: 42, train_batch_id: 150, avg_cost: 3.5796213150024414 grad_norm: 1.2486884593963623, clipped: 1.0
+epoch: 42, train_batch_id: 200, avg_cost: 3.545675754547119 grad_norm: 0.9494941234588623, clipped: 0.9494941234588623
+Finished epoch 42, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 42 validation loss: 3.5589163303375244
+Start train epoch 43, lr=0.0001 for run StartEnd-20
+epoch: 43, train_batch_id: 0, avg_cost: 3.5434751510620117 grad_norm: 1.358703851699829, clipped: 1.0
+epoch: 43, train_batch_id: 50, avg_cost: 3.558149814605713 grad_norm: 3.735222339630127, clipped: 1.0
+epoch: 43, train_batch_id: 100, avg_cost: 3.550262689590454 grad_norm: 1.630632758140564, clipped: 1.0
+epoch: 43, train_batch_id: 150, avg_cost: 3.5577027797698975 grad_norm: 3.024571180343628, clipped: 1.0
+epoch: 43, train_batch_id: 200, avg_cost: 3.549227714538574 grad_norm: 2.3340253829956055, clipped: 1.0
+Finished epoch 43, took 00:01:09 s
+Validating...
+epoch: 43 validation loss: 3.5725441694259645
+Start train epoch 44, lr=0.0001 for run StartEnd-20
+epoch: 44, train_batch_id: 0, avg_cost: 3.5875885486602783 grad_norm: 1.319300651550293, clipped: 1.0
+epoch: 44, train_batch_id: 50, avg_cost: 3.5734806060791016 grad_norm: 1.3321419954299927, clipped: 1.0
+epoch: 44, train_batch_id: 100, avg_cost: 3.571242332458496 grad_norm: 1.6885652542114258, clipped: 1.0
+epoch: 44, train_batch_id: 150, avg_cost: 3.555150032043457 grad_norm: 1.48135507106781, clipped: 1.0
+epoch: 44, train_batch_id: 200, avg_cost: 3.5572824478149414 grad_norm: 1.5170058012008667, clipped: 1.0
+Finished epoch 44, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 44 validation loss: 3.567001485824585
+Start train epoch 45, lr=0.0001 for run StartEnd-20
+epoch: 45, train_batch_id: 0, avg_cost: 3.5710692405700684 grad_norm: 1.6965904235839844, clipped: 1.0
+epoch: 45, train_batch_id: 50, avg_cost: 3.557877540588379 grad_norm: 1.161933422088623, clipped: 1.0
+epoch: 45, train_batch_id: 100, avg_cost: 3.5515503883361816 grad_norm: 2.49715518951416, clipped: 1.0
+epoch: 45, train_batch_id: 150, avg_cost: 3.56596040725708 grad_norm: 2.6753358840942383, clipped: 1.0
+epoch: 45, train_batch_id: 200, avg_cost: 3.555447578430176 grad_norm: 1.8023786544799805, clipped: 1.0
+Finished epoch 45, took 00:01:09 s
+Validating...
+epoch: 45 validation loss: 3.5438610076904298
+Start train epoch 46, lr=0.0001 for run StartEnd-20
+epoch: 46, train_batch_id: 0, avg_cost: 3.5383048057556152 grad_norm: 1.5895085334777832, clipped: 1.0
+epoch: 46, train_batch_id: 50, avg_cost: 3.5652194023132324 grad_norm: 1.526768445968628, clipped: 1.0
+epoch: 46, train_batch_id: 100, avg_cost: 3.5632989406585693 grad_norm: 2.8636579513549805, clipped: 1.0
+epoch: 46, train_batch_id: 150, avg_cost: 3.566133975982666 grad_norm: 2.5395455360412598, clipped: 1.0
+epoch: 46, train_batch_id: 200, avg_cost: 3.5529661178588867 grad_norm: 1.1675868034362793, clipped: 1.0
+Finished epoch 46, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 46 validation loss: 3.5610063552856444
+Start train epoch 47, lr=0.0001 for run StartEnd-20
+epoch: 47, train_batch_id: 0, avg_cost: 3.578307628631592 grad_norm: 1.366949200630188, clipped: 1.0
+epoch: 47, train_batch_id: 50, avg_cost: 3.530109167098999 grad_norm: 1.9987447261810303, clipped: 1.0
+epoch: 47, train_batch_id: 100, avg_cost: 3.545795440673828 grad_norm: 1.4787448644638062, clipped: 1.0
+epoch: 47, train_batch_id: 150, avg_cost: 3.547441005706787 grad_norm: 1.6035959720611572, clipped: 1.0
+epoch: 47, train_batch_id: 200, avg_cost: 3.5386319160461426 grad_norm: 2.3616111278533936, clipped: 1.0
+Finished epoch 47, took 00:01:09 s
+Validating...
+epoch: 47 validation loss: 3.5633447408676147
+Start train epoch 48, lr=0.0001 for run StartEnd-20
+epoch: 48, train_batch_id: 0, avg_cost: 3.5761826038360596 grad_norm: 2.0714471340179443, clipped: 1.0
+epoch: 48, train_batch_id: 50, avg_cost: 3.565321207046509 grad_norm: 1.5668147802352905, clipped: 1.0
+epoch: 48, train_batch_id: 100, avg_cost: 3.553995132446289 grad_norm: 2.5677311420440674, clipped: 1.0
+epoch: 48, train_batch_id: 150, avg_cost: 3.5425331592559814 grad_norm: 1.4374263286590576, clipped: 1.0
+epoch: 48, train_batch_id: 200, avg_cost: 3.5507426261901855 grad_norm: 1.5543780326843262, clipped: 1.0
+Finished epoch 48, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 48 validation loss: 3.5569534063339234
+Start train epoch 49, lr=0.0001 for run StartEnd-20
+epoch: 49, train_batch_id: 0, avg_cost: 3.569395065307617 grad_norm: 2.760068416595459, clipped: 1.0
+epoch: 49, train_batch_id: 50, avg_cost: 3.548429489135742 grad_norm: 3.973679304122925, clipped: 1.0
+epoch: 49, train_batch_id: 100, avg_cost: 3.563561201095581 grad_norm: 2.339707136154175, clipped: 1.0
+epoch: 49, train_batch_id: 150, avg_cost: 3.537205219268799 grad_norm: 1.7430803775787354, clipped: 1.0
+epoch: 49, train_batch_id: 200, avg_cost: 3.562412738800049 grad_norm: 1.9674474000930786, clipped: 1.0
+Finished epoch 49, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 49 validation loss: 3.553832983970642
+Start train epoch 50, lr=0.0001 for run StartEnd-20
+epoch: 50, train_batch_id: 0, avg_cost: 3.5494773387908936 grad_norm: 2.5828804969787598, clipped: 1.0
+epoch: 50, train_batch_id: 50, avg_cost: 3.5486040115356445 grad_norm: 1.3793165683746338, clipped: 1.0
+epoch: 50, train_batch_id: 100, avg_cost: 3.5477371215820312 grad_norm: 0.9239465594291687, clipped: 0.9239465594291687
+epoch: 50, train_batch_id: 150, avg_cost: 3.5693507194519043 grad_norm: 2.511659860610962, clipped: 1.0
+epoch: 50, train_batch_id: 200, avg_cost: 3.5331296920776367 grad_norm: 1.2321968078613281, clipped: 1.0
+Finished epoch 50, took 00:01:09 s
+Saving model and state...
+Validating...
+epoch: 50 validation loss: 3.5471803903579713
